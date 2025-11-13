@@ -80,13 +80,13 @@ int parallel_alignment(const string &A, const string &B, int num_threads) {
 int main() {
     srand(time(0));  // seed random generator
 
-int size = 1000; // you can change to 10000 later for benchmarking
+int size = 5000; // you can change to 10000 later for benchmarking
 string seqA = random_dna(size);
 string seqB = random_dna(size);
 
 cout << "DNA Sequence Alignment using Needleman–Wunsch Algorithm\n";
-cout << "Sequence A (first 50 bases): " << seqA.substr(0, 50) << "...\n";
-cout << "Sequence B (first 50 bases): " << seqB.substr(0, 50) << "...\n";
+cout << "Sequence A (first 50 bases): " << seqA.substr(0, 5000) << "...\n";
+cout << "Sequence B (first 50 bases): " << seqB.substr(0, 5000) << "...\n";
 
 
 

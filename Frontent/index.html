@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DNA Sequence Matcher</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>DNA Sequence Alignment (Serial vs Parallel)</h1>
+  <input type="file" id="seq1" accept=".txt">
+  <input type="file" id="seq2" accept=".txt">
+  <button id="run">Run Alignment</button>
+
+  <div id="result">
+    <h2>Results</h2>
+    <p id="serial"></p>
+    <p id="parallel"></p>
+    <canvas id="matrix"></canvas>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
